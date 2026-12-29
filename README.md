@@ -30,9 +30,11 @@ class Harshal:
 ---
 ---
 
-## 🐍 Contribution Graph
+---
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Harshal182005/Harshal182005/output/github-contribution-grid-snake.svg)
+## 📈 My GitHub Contributions
+
+![GitHub Contributions](https://ghchart.rshah.org/2ea043/Harshal182005)
 
 
 
