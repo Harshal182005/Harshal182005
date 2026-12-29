@@ -28,10 +28,12 @@ class Harshal:
 
 ---
 ---
+---
 
-# 📈 My Contribution Activity
+## 🐍 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harshal182005&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Harshal's%20Contribution%20Graph)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Harshal182005/Harshal182005/output/github-contribution-grid-snake.svg)
+
 
 
 # ⚡ Tech Stack
