@@ -32,11 +32,6 @@ class Harshal:
 
 ---
 
-## 📈 My GitHub Contributions
-
-![GitHub Contributions](https://ghchart.rshah.org/2ea043/Harshal182005)
-
-
 
 # ⚡ Tech Stack
 
